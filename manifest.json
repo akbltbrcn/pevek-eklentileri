@@ -5,18 +5,17 @@
   "author": "akbltbrcn",
   "scrapers": [
     {
-      "id": "hdfilmcehennemi",
-      "name": "Hdfilmcehennemi",
-      "description": "hdfilmcehennemi.nl — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.2",
+      "id": "4kdizi",
+      "name": "4kDizi",
+      "description": "4kdizi.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
       "author": "akbltbrcn",
       "supportedTypes": [
-        "movie",
         "tv"
       ],
-      "filename": "providers/hdfilmcehennemi.js",
+      "filename": "providers/4kdizi.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=4kdizi.com&sz=128",
       "contentLanguage": [
         "tr"
       ],

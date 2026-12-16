@@ -10,5 +10,5 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/akbltbrcn/peve
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/akbltbrcn/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
-- **Hdfilmcehennemi** — https://www.hdfilmcehennemi.nl
+- **4kDizi** — https://www.4kdizi.com
 
