@@ -1,23 +1,22 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
-        "fileHash": "sha256-6031dca253602cc87115a857bafae7b5fac254bcdd04dc46fba0f960e22a9744",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=4kdizi.com&sz=128",
+        "fileHash": "sha256-458d14b461e5437eb710bd2c94b23792a682a02d6439ce66ab480d07f14645ea",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/akbltbrcn/pevek-eklentileri",
-        "fileSize": 291745,
+        "fileSize": 291254,
         "status": 1,
         "language": "tr",
         "authors": [
             "akbltbrcn"
         ],
         "tvTypes": [
-            "Movie",
             "TvSeries"
         ],
-        "version": 23002,
-        "internalName": "Hdfilmcehennemi",
-        "description": "Hdfilmcehennemi (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/akbltbrcn/pevek-eklentileri/builds/Hdfilmcehennemi.cs3",
-        "name": "Hdfilmcehennemi"
+        "version": 23001,
+        "internalName": "P4kDizi",
+        "description": "4kDizi (4kdizi.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/akbltbrcn/pevek-eklentileri/builds/P4kDizi.cs3",
+        "name": "P4kDizi"
     }
 ]
