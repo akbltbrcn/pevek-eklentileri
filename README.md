@@ -10,4 +10,4 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/akbltbrcn/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler (1)
-- Hdfilmcehennemi — https://www.hdfilmcehennemi.nl
+- 4kDizi — https://www.4kdizi.com
